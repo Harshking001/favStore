@@ -1,0 +1,206 @@
+#ProfilePage{
+    background: var(--profile);
+}
+
+#profile-header{
+    display: none;
+    justify-content: center;
+    margin-bottom: 30px;
+
+    .header{
+        width: 100%;
+        max-width: 800px;
+        background: var(--color-white);
+        box-shadow: 3px 3px 5px var(--color-text);
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+
+        i{
+            margin: 10px;
+            cursor: pointer;
+        }
+    }
+}
+
+#profile-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 90vh;
+
+    #profile{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        align-content: center;
+        position: relative;
+
+        .profile{
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            width: 80%;
+            margin-top: 20px;
+            padding: 50px 20px;
+            height: 20dvh;
+            border-radius: 10px;
+            background: var(--color-buttons);
+            max-width: 1000px;
+
+            img{
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                padding: 2px;
+                box-shadow: 3px 3px 10px;
+                margin-right: 10px;
+            }
+
+            .username{
+                color: var(--color-username);
+
+                h1{
+                    color: var(--color-text);
+                    text-shadow: 3px 3px 3px var(--color-username);
+                }
+            }
+        }
+
+        .contacts{
+            display: flex;
+            width: 100%;
+            max-width: 500px;
+            font-size: 300%;
+            justify-content: space-evenly;
+            padding: 20px;
+            text-shadow: 3px 3px 3px var(--color-text);
+            
+            a{
+                .bi-facebook{
+                    color: rgb(1, 1, 223);
+                }
+
+                .bi-tiktok{
+                    color: black;
+                }
+
+                .bi-whatsapp{
+                    color: rgb(1, 177, 1);
+                }
+
+                .bi-instagram{
+                    color: rgb(189, 1, 196);
+                }
+            }
+        }
+
+        .about{
+            max-width: 500px;
+            text-align: center;
+            color: rgb(0, 111, 145);
+            padding: 0 10px;
+        }
+
+        .ratting{
+            display: flex;
+            margin: 10px;
+            text-shadow: 2px 2px 3px var(--color-text);
+
+            i{
+                color: orange;
+            }
+        }
+    }
+
+    .buttons{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        max-width: 1000px;
+
+
+        .button{
+            width: 100%;
+            margin: 10px;
+            justify-content: center;
+            display: flex;
+            border: 1px solid;
+            color: var(--color-bg)
+        }
+
+        .deposit{
+            background: rgba(27, 236, 8, 0.507);
+            border-style: none;
+            color: var(--color-text)
+        }
+
+        .deposit:hover{
+            background: rgba(19, 192, 3, 0.767);
+        }
+    }
+}
+
+.account{
+    display: flex;
+    justify-content: center;
+
+    .create-account{
+        max-width: 500px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        background: var(--color-buttons);
+        margin: 10px;
+        padding: 10px;
+        border-radius: 20px;
+        /* box-shadow: 1px 1px 300px; */
+
+        p{
+            color: var(--color-text-primary)
+        }
+
+        .button{
+            background: var(--color-green);
+            color: var(--color-white);
+            margin-top: 10px;
+            transition: all 0.5s ease
+        }
+
+        .button:hover{
+            scale: 0.9;
+        }
+    }
+}
+
+#no-products{
+    display: flex;
+    justify-content: center;
+
+    .no-products{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: var(--color-white);
+        padding: 20px;
+        margin: 20px 10px;
+        border-radius: 10px;
+        width: 100%;
+        text-align: center;
+
+        .button{
+            color: var(--color-white);
+            background: var(--color-text);
+            margin-top: 10px;
+            transition: all 0.5s ease;
+        }
+
+        .button:hover{
+            scale: 0.9;
+        }
+    }
+}

@@ -1,0 +1,111 @@
+:root{
+  --color-bg: rgb(237, 238, 237);
+  --color-text: black;
+  --color-white: white;
+  --color-text-primary: grey;
+  --color-red: red;
+  --color-orange: rgb(255, 168, 5);
+  --color-primary: linear-gradient(45deg, rgba(4, 187, 211, 0.76), rgba(190, 0, 207, 0.781));
+  --color-secondary: linear-gradient(45deg,rgba(67, 198, 238, 0.822),rgba(101, 9, 155, 0.774), rgba(224, 67, 238, 0.822));
+  --color-grey: linear-gradient(225deg, grey, black);
+  --color-username: rgb(168, 2, 154);
+  --color-green: linear-gradient(45deg,rgb(0, 211, 0), rgb(0, 97, 0));
+  --color-hero: linear-gradient(45deg,rgb(67, 198, 238),rgb(101, 9, 155), rgb(224, 67, 238));
+  --color-footer: linear-gradient(45deg,rgb(0, 0, 0), rgb(80, 80, 80), rgb(1, 24, 26));
+  --color-black: radial-gradient(grey,black);
+
+  --bg: rgb(1, 22, 26);
+  --text: white;
+  --profile: linear-gradient(rgb(2, 148, 192),rgb(247, 0, 255),transparent,transparent);
+  --color-buttons: rgba(170, 170, 170, 0.281);
+  --color-buttons-hover: rgba(170, 170, 170, 0.726);
+}
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  background: var(--color-bg);
+  overflow-x: hidden;
+  color: var(--color-text);
+
+  .loader{
+        height: 100px;
+        width: 100px;
+        border-radius: 50%;
+        border: 15px solid;
+        border-top: 1px solid grey;
+        animation: spin 0.8s linear infinite ;
+    }
+    
+  .link{
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .button{
+    padding: 10px 20px;
+    background: var(--color-bg);
+    background: var(--color-buttons);
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    .cover{
+      border-radius: 50%;
+      position: absolute;
+      background: var(--color-secondary);
+      transition: all 0.5s ease;
+      height: 150px;
+      width: 150px;
+      bottom: -155px;
+    }
+  }
+
+  .button:hover{
+    scale: 0.95;
+    background: var(--color-buttons-hover);
+  }
+
+  .button:hover{
+    .cover{
+      bottom: -80px;
+    }
+  }
+
+  input{
+    border-style: none;
+    outline: none;
+  }
+
+  .ad{
+        display: flex;
+        background: var(--color-white);
+        padding: 20px;
+        border-radius: 10px;
+        margin: 5px;
+        align-items: center;
+        position: relative;
+        margin-top: 20px;
+
+        width: 92%;
+
+        .ad-banner{
+            position:absolute;
+            top: -5px;
+            right: -5px;
+            background: linear-gradient(45deg,rgb(0, 255, 0), rgb(0, 150, 0));
+            color: var(--color-bg);
+            padding: 5px;
+        }
+    }
+}
+
+::-webkit-scrollbar{
+  display: none;
+}

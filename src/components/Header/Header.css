@@ -1,0 +1,36 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: var(--color-white);
+    align-items: center;
+    z-index: 10;
+    box-shadow: 2px 2px 4px var(--color-text);
+
+    .links{
+        display: flex;
+        align-items: center;
+        .login-button{
+            background: var(--color-green);
+            color: var(--color-bg);
+            margin-left: 5px;
+
+            .cover{
+                background: var(--color-activities);
+            }
+        }
+
+        i{
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .profile{
+            color: var(--color-bg);
+            background: var(--color-text);
+            margin-left: 5px;
+        }
+    }
+
+
+}

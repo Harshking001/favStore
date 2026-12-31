@@ -1,0 +1,123 @@
+#hero{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    position: relative;
+    height: 75dvh;
+    flex-direction: column;
+
+    .hero{
+        background: var(--color-hero);
+        top: 4px;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 10px;
+        position: absolute;
+        z-index: 11;
+        max-width: 800px;
+        padding-left: 40px;
+        color: var(--color-bg);
+        box-shadow: 2px 2px 5px var(--color-text);
+
+        img{
+            position: absolute;
+            right: 0;
+            height: 100%;
+            width: 70%;
+        }
+
+        .button{
+            margin-top: 5px;
+            width: 90px;
+            border: 1px solid var(--color-bg)
+        }
+
+        h1, p{
+            width: 70%;
+            z-index: 1;
+        }
+        
+        h1{
+            font-size: 250%;
+            text-shadow: 2px 2px 3px var(--color-text);
+        }
+    }
+
+    .hero-offer{
+        background: var(--color-secondary);
+        border-radius: 20px;
+        height: 70%;
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        padding: 10px;
+        position: relative;
+        max-width: 800px;
+        color: var(--color-bg);
+        box-shadow: 2px 2px 5px var(--color-text);
+        
+        
+        .hero-banner{
+            background: var(--color-orange);
+            position: absolute;
+            right: -10px;
+            top: -10px;
+            padding: 20px;
+            color: var(--color-bg);
+            box-shadow: 1px 1px 3px var(--color-text);
+        }
+
+        .price{
+            color: var(--color-orange)
+        }
+
+        img{
+            position: absolute;
+            top: -30%;
+            right: 0;
+            height: 100%;
+            width: 70%;
+        }
+
+        .button{
+            position: absolute;
+            right: 10px;
+            margin-top: 5px;
+
+            width: 80px;
+            border: 1px solid var(--color-bg)
+        }
+        h1, p{
+            width: 70%;
+            z-index: 1;
+        }
+        
+        h1{
+            text-shadow: 2px 2px 3px var(--color-text);
+        }
+
+        .rating{
+            position: absolute;
+            top: 10px;
+            color: var(--color-orange)
+        }
+    }
+
+    .index{
+        display: flex;
+        margin-top: 5px;
+
+        .dot{
+            width: 8px;
+            height: 8px;
+            background: var(--color-grey);
+            border-radius: 50%;
+            margin: 1px;
+            cursor: pointer;
+        }
+    }
+}

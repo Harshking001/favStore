@@ -1,0 +1,65 @@
+#cartPage{
+    .products{
+        .product{
+            .cancel{
+                background: rgb(253, 37, 37);
+                color: var(--color-bg);
+                transition: all 0.5s ease;
+            }
+
+            .cancel:hover{
+                background: rgb(241, 99, 99);
+            }
+
+            .onProgress{
+                border-radius: 0 0 10px 10px ;
+                color: var(--color-bg);
+                cursor: default;
+                background: linear-gradient( rgba(250, 204, 135, 0.658),rgb(255, 136, 0));
+                box-shadow: 3px -3px 10px rgba(245, 128, 32, 0.849);
+            }
+
+            .done{
+                color: var(--color-bg);
+                border-radius: 10px 10px 0 0;
+                cursor: default;
+                background: linear-gradient( rgb(29, 175, 0),rgb(21, 255, 0));
+                box-shadow: 5px 5px 10px rgba(16, 167, 2, 0.849);
+            }
+        }
+    }
+}
+
+.popup{
+    #popup{
+        .checkbox{
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: start;
+
+            input{
+                width: 20px;
+                height: 20px;
+                background: rgb(0, 0, 0);
+                margin-right: 5px;
+            }
+        }
+    }
+}
+
+.heading{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding: 0 10px;
+
+        h3{
+            max-width: 800px;
+            width: 100%;
+
+            span{
+                color:var(--color-text-primary)
+            }
+        }
+    }
