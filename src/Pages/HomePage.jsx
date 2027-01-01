@@ -1,86 +1,76 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Header from '../components/Header/Header'
 import Hero from '../components/Hero/Hero'
 import "./HomePage.css"
 import { Link, useNavigate } from 'react-router-dom'
 import Footer from '../components/Footer/Footer'
+import { supabase } from '../../../social/src/lib/supabaseClient'
 
 const HomePage = () => {
 
   const [categories, setCategories] = useState([
-    {
-      "category": "furniture",
-      "class": "bi bi-house-gear"
-    },
-    {
-      "category": "smart phones",
-      "class": "bi bi-phone-fill"
-    },
-    {
-      "category": "fashion",
-      "class": "bi bi-star-fill"
-    },
-    {
-      "category": "sport",
-      "class": "bi bi-person-fill"
-    },
-    {
-      "category": "food",
-      "class": "bi bi-cup-fill"
-    },
-    {
-      "category": "smart tv",
-      "class": "bi bi-tv-fill"
-    },
-    {
-      "category": "drinks",
-      "class": "bi bi-house-gear"
-    },
-    {
-      "category": "electronics",
-      "class": "bi bi-speaker"
-    }
-  ])
+  { "category": "furniture", "class": "bi bi-house-gear" },
+  { "category": "smart phones", "class": "bi bi-phone-fill" },
+  { "category": "fashion", "class": "bi bi-bag-heart" },
+  { "category": "sports", "class": "bi bi-dribbble" },
+  { "category": "groceries", "class": "bi bi-basket" },
+  { "category": "smart tv", "class": "bi bi-tv-fill" },
+  { "category": "drinks", "class": "bi bi-cup-straw" },
+  { "category": "electronics", "class": "bi bi-speaker-fill" },
+  { "category": "beauty", "class": "bi bi-stars" },
+  { "category": "baby products", "class": "bi bi-balloon-heart" },
+  { "category": "home appliances", "class": "bi bi-plugin" },
+  { "category": "automotive", "class": "bi bi-car-front-fill" },
+  { "category": "computers", "class": "bi bi-laptop" },
+  { "category": "shoes", "class": "bi bi-handbag" },
+  { "category": "toys and games", "class": "bi bi-controller" },
+  { "category": "health and wellness", "class": "bi bi-heart-pulse" },
+])
+
   const navigate = useNavigate()
   const [offers, setOffers] = useState(
     [
-      {
-        "id": "40fednm-380hlu-2jlsa-bghj",
-        "name": "sumsang galaxy s26",
-        "description": "wwwwwwwwwwwwb yyyyy wwwwwwww sssssssss hhhhhhh",
-        "images": ["/img (1).png","/img (1).png","/img (1).png","/img (1).png"],
-        "price": "20000",
-        "userID": "",
-        "banner": "25% off",
-      },
-      {
-        "id": "2d0psunmk7-380hlu-jkasio-wa-bghj",
-        "name": "sumsang galaxy s26",
-        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit",
-        "images": ["/img (2).png","/img (1).png","/img (1).png","/img (1).png"],
-        "price": "20000",
-        "userID": "",
-        "banner": "25% off",
-      },
-      {
-        "id": "2dqwiojs-sk7-380hlu-2jlsa-bghj",
-        "name": "sumsang galaxy s26",
-        "description": "Lorem ipsum, dolor sit amet consec",
-        "images": ["/img (3).png","/img (1).png","/img (1).png","/img (1).png"],
-        "price": "23000",
-        "userID": "",
-        "banner": "-25%",
-      },
-      {
-        "id": "2d0psunmk7-380hlu-2jlsa-bghj",
-        "name": "sumsang galaxy s26",
-        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumen",
-        "images": ["/img (4).png","/img (1).png","/img (1).png","/img (1).png"],
-        "price": "200",
-        "userID": "",
-        "banner": "40% off",
-      }
-    ]
+      // {
+      //     "created_at": "2027-01-01T06:20:03.04454+00:00",
+      //     "name": "Water Dispenser",
+      //     "description": "Sonar SR-A3 Hot & Normal Water Dispenser - Plastic - 300x290x840mm - Black plus 3 cups free gift",
+      //     "images": [
+      //         "https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/91/4617523/1.jpg?8712",
+      //         "https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/91/4617523/2.jpg?8712",
+      //         "https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/91/4617523/5.jpg?3844"
+      //     ],
+      //     "price": 10000,
+      //     "banner": "text",
+      //     "category": [
+      //         "dispenser"
+      //     ],
+      //     "offer": false,
+      //     "items": 20,
+      //     "items-remaining": 10,
+      //     "id": "550e8400-e29b-41d4-a716-446655440000"
+      // },
+      // {
+      //     "created_at": "2027-01-01T06:51:02.72826+00:00",
+      //     "name": "Samsung Galaxy A07",
+      //     "description": "Samsung Galaxy A07 4G, 6.7\", 64GB + 4GB RAM (Dual SIM), 5000mAh, Black (2YRs WRTY)",
+      //     "images": [
+      //         "https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/45/4576523/1.jpg?6869",
+      //         "https://ke.jumia.is/unsafe/fit-in/150x150/filters:fill(white)/product/45/4576523/2.jpg?6869",
+      //         "https://ke.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/45/4576523/5.jpg?6869"
+      //     ],
+      //     "price": 18500,
+      //     "banner": "text",
+      //     "category": [
+      //         "smartphone",
+      //         "sumsang",
+      //         "a07"
+      //     ],
+      //     "offer": false,
+      //     "items": 20,
+      //     "items-remaining": 10,
+      //     "id": "4c03a342-e161-41a4-a827-0472a09841de"
+      // }
+  ]
   )
   const [trending, setTrendTrending] = useState(
       {
@@ -93,6 +83,21 @@ const HomePage = () => {
         "banner": "25% off",
       }
   )
+
+  useEffect(()=>{
+    async function get_products(){
+          const {data, error} = await supabase
+          .from("products")
+          .select("*")
+          .eq("offer", true);
+    
+          if(data){
+            setOffers(data);
+          }
+        }
+
+        get_products()
+  },[])
 
   return (
     <div id="homepage">
@@ -137,13 +142,15 @@ const HomePage = () => {
           }}>{offer.description}</p>
             <h4 className="price">ksh{offer.price}</h4>
             <div className="button add">add <i className="bi-cart3"></i><div className="cover"></div></div>
-            <div className="ratting">
+
+            {/* <div className="ratting">
               <i className="bi-star-fill"></i>
               <i className="bi-star-fill"></i>
               <i className="bi-star-fill"></i>
               <i className="bi-star-fill"></i>
               <i className="bi-star-half"></i>
-            </div>
+            </div> */}
+
           </div>
           ))}
         <Link to="/shop" className="link more">more offers</Link>

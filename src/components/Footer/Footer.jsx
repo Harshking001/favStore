@@ -1,51 +1,143 @@
-import { NavLink } from "react-router-dom"
-import "./Footer.css"
+
+import { NavLink } from "react-router-dom";
+import "./Footer.css";
 
 const Footer = () => {
   return (
-    <footer>
+    <footer className="main-footer">
+
       <div className="footer">
-        
-        <div className="text">
-            <h3>My FavStore MTP <i className="bi bi-cart3-fill"></i></h3>
-            <p>Shop ur favorite😍</p>
+
+        {/* BRAND */}
+        <div className="footer-brand">
+          <h3>
+            My FavStore MTP
+            <i className="bi bi-cart3-fill"></i>
+          </h3>
+
+          <p>
+            Shop your favorites 😍
+            <br />
+            Quality products at your favorite prices.
+          </p>
+
+          <div className="footer-brand-tag">
+            <i className="bi bi-heart-fill"></i>
+            Made for your shopping experience
+          </div>
         </div>
 
-        <div className="links">
-            <h3>Quick links</h3>
-            <div id="links">
-                <NavLink to="/" className={({isActive})=>{
-                    return isActive ? "link active" : "link"
-                }}>Home</NavLink>
-                <NavLink to="/shop" className={({isActive})=>{
-                    return isActive ? "link active" : "link"
-                }}>Shop</NavLink>
-                <NavLink to="/activities" className={({isActive})=>{
-                    return isActive ? "link active" : "link"
-                }}>Activities</NavLink>
-                <NavLink to="/cart" className={({isActive})=>{
-                    return isActive ? "link active" : "link"
-                }}>Cart</NavLink>
-                <NavLink to="/profile" className={({isActive})=>{
-                    return isActive ? "link active" : "link"
-                }}>Profile</NavLink>
-            </div>
+        {/* QUICK LINKS */}
+        <div className="footer-links-section">
+          <h3>Quick Links</h3>
+
+          <div className="links">
+            <NavLink
+              to="/"
+              end
+              className={({ isActive }) =>
+                isActive ? "link active" : "link"
+              }
+            >
+              <i className="bi bi-house"></i>
+              Home
+            </NavLink>
+
+            <NavLink
+              to="/shop"
+              className={({ isActive }) =>
+                isActive ? "link active" : "link"
+              }
+            >
+              <i className="bi bi-shop"></i>
+              Shop
+            </NavLink>
+
+            <NavLink
+              to="/activities"
+              className={({ isActive }) =>
+                isActive ? "link active" : "link"
+              }
+            >
+              <i className="bi bi-activity"></i>
+              Activities
+            </NavLink>
+
+            <NavLink
+              to="/cart"
+              className={({ isActive }) =>
+                isActive ? "link active" : "link"
+              }
+            >
+              <i className="bi bi-cart3"></i>
+              Cart
+            </NavLink>
+
+            <NavLink
+              to="/profile"
+              className={({ isActive }) =>
+                isActive ? "link active" : "link"
+              }
+            >
+              <i className="bi bi-person"></i>
+              Profile
+            </NavLink>
+          </div>
         </div>
 
-        <div className="follow">
-            <h3>Follow us</h3>
-            <div id="follow-links">
-                <i className="bi bi-facebook">f</i>
-                <i className="bi bi-instagram">i</i>
-                <i className="bi bi-tiktok">t</i>
-            </div>
+        {/* SOCIAL LINKS */}
+        <div className="footer-social-section">
+          <h3>Follow Us</h3>
+
+          <p>Stay connected with us on social media.</p>
+
+          <div className="follow">
+
+            <a
+              href="https://facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <i className="bi bi-facebook"></i>
+            </a>
+
+            <a
+              href="https://instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <i className="bi bi-instagram"></i>
+            </a>
+
+            <a
+              href="https://tiktok.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok"
+            >
+              <i className="bi bi-tiktok"></i>
+            </a>
+
+          </div>
         </div>
 
       </div>
-      
-      <div id="footer">@2027. My favorite store MTP. Shop ur favorite at ur favorite price</div>
-    </footer>
-  )
-}
 
-export default Footer
+      {/* COPYRIGHT */}
+      <div id="footer">
+        <p>
+          © 2027 My FavStore MTP. All rights reserved.
+        </p>
+
+        <span>
+          Shop your favorite products at your favorite prices.
+        </span>
+      </div>
+
+    </footer>
+  );
+};
+
+export default Footer;
