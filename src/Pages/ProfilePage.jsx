@@ -32,42 +32,42 @@ const ProfilePage = () => {
   });
 
   const [products, setProducts] = useState([
-    {
-      productID: "we209303jknml1-290801-1",
-      name: "Samsung Galaxy S26",
-      description: "Samsung RAM 12GB ROM 256GB",
-      category: "Phones",
-      price: 20290,
-      rating: 5,
-      images: ["/img (5).png"],
-    },
-    {
-      productID: "w12099303jknml1-290801-1",
-      name: "Samsung Galaxy S26",
-      description: "Premium smartphone with amazing features.",
-      category: "Phones",
-      price: 20290,
-      rating: 5,
-      images: ["/hero.png"],
-    },
-    {
-      productID: "we209303j239298-290801-1",
-      name: "Samsung Galaxy S26",
-      description: "High performance and modern design.",
-      category: "Phones",
-      price: 20290,
-      rating: 4,
-      images: ["/img (6).png"],
-    },
-    {
-      productID: "093jk9303jknml1-290801-1",
-      name: "Samsung Galaxy S26",
-      description: "Quality technology at a great price.",
-      category: "Phones",
-      price: 20290,
-      rating: 5,
-      images: ["/img (4).png"],
-    },
+    // {
+    //   productID: "we209303jknml1-290801-1",
+    //   name: "Samsung Galaxy S26",
+    //   description: "Samsung RAM 12GB ROM 256GB",
+    //   category: "Phones",
+    //   price: 20290,
+    //   rating: 5,
+    //   images: ["/img (5).png"],
+    // },
+    // {
+    //   productID: "w12099303jknml1-290801-1",
+    //   name: "Samsung Galaxy S26",
+    //   description: "Premium smartphone with amazing features.",
+    //   category: "Phones",
+    //   price: 20290,
+    //   rating: 5,
+    //   images: ["/hero.png"],
+    // },
+    // {
+    //   productID: "we209303j239298-290801-1",
+    //   name: "Samsung Galaxy S26",
+    //   description: "High performance and modern design.",
+    //   category: "Phones",
+    //   price: 20290,
+    //   rating: 4,
+    //   images: ["/img (6).png"],
+    // },
+    // {
+    //   productID: "093jk9303jknml1-290801-1",
+    //   name: "Samsung Galaxy S26",
+    //   description: "Quality technology at a great price.",
+    //   category: "Phones",
+    //   price: 20290,
+    //   rating: 5,
+    //   images: ["/img (4).png"],
+    // },
   ]);
 
   const [following, setFollowing] = useState(false);
