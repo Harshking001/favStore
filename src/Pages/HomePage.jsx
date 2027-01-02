@@ -74,14 +74,13 @@ const HomePage = () => {
   )
   const [trending, setTrendTrending] = useState(
       {
-        "id": "40fednm-380hlu-2jlsa-bghj",
-        "name": "sumsang galaxy s26",
-        "about": "wwwwwwwwwwwwb yyyyy wwwwwwww sssssssss hhhhhhh",
-        "images": ["/img (1).png","/img (1).png","/img (1).png","/img (1).png"],
-        "price": "20000",
-        "userID": "",
-        "banner": "25% off",
-      }
+            "id": "bd60486e-5882-404a-8063-4ba57dda3c7f",
+            "name": "Apple iPhone 13 pro.",
+            "about": "Apple Iphone 13 pro 256gb brand new 5G",
+            "price": "98999",
+            "banner": "15% off",
+            "images": ["/main-offer.png"] 
+        }
   )
 
   useEffect(()=>{
@@ -162,14 +161,7 @@ const HomePage = () => {
           <h3><i className="bi-circle"></i> Best deal off</h3>
             <div className="product">
               <div id="product">
-                <div className="ratting">
-                  <i className="bi-star-fill"></i>
-                  <i className="bi-star-fill"></i>
-                  <i className="bi-star-fill"></i>
-                  <i className="bi-star-fill"></i>
-                  <i className="bi-star-half"></i>
-                  4.5
-                </div>
+
                 <h3>{trending.name}</h3>
                 <h4 className="price">ksh{trending.price}</h4>
                 <Link to={`/shop/${trending.id}`} className="button shop link">shop now <div className="cover"></div></Link>

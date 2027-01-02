@@ -528,7 +528,7 @@ const ShopPage = () => {
                           navigate(`/shop/${productId}`)
                         }
                       >
-                        {toText(product.title) || "Untitled product"}
+                        {toText(product.name) || "Untitled product"}
                       </h3>
 
                       <p className="product-description">

@@ -16,10 +16,10 @@ const Navbar = () => {
                 <p>shop</p>
             </NavLink>
 
-            <NavLink className={({isActive})=>{return isActive ? "active-link link" : "link"}} to="/cart">
+            {/* <NavLink className={({isActive})=>{return isActive ? "active-link link" : "link"}} to="/cart">
                 <i className=" bi bi-cart-fill"></i>
                 <p>cart</p>
-            </NavLink>
+            </NavLink> */}
 
             <NavLink className={({isActive})=>{return isActive ? "active-link link" : "link"}} to="/profile">
                 <i className="bi bi-person-circle"></i>

@@ -20,12 +20,12 @@ const Hero = () => {
 
     const [offer, setOffer] = useState(
         {
-            "id": "we80-79801-2910-8291-112",
-            "title": "Black november with 50% off.",
-            "about": "Dont miss this new black november offer just for your.",
-            "price": "19999",
-            "banner": "50% off",
-            "imgs": ["./img (1).png", "./img (2).png"] 
+            "id": "bd60486e-5882-404a-8063-4ba57dda3c7f",
+            "title": "Apple iPhone 13 pro.",
+            "about": "Apple Iphone 13 pro 256gb brand new 5G",
+            "price": "98999",
+            "banner": "15% off",
+            "imgs": ["/main-offer.png"] 
         }
     )
   return (
