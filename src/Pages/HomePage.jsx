@@ -4,7 +4,7 @@ import Hero from '../components/Hero/Hero'
 import "./HomePage.css"
 import { Link, useNavigate } from 'react-router-dom'
 import Footer from '../components/Footer/Footer'
-import { supabase } from '../../../social/src/lib/supabaseClient'
+import { supabase } from "../lib/supabaseClient";
 
 const HomePage = () => {
 

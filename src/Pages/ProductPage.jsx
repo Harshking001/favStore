@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import Footer from "../components/Footer/Footer";
-import { supabase } from "../../../social/src/lib/supabaseClient";
+import { supabase } from "../lib/supabaseClient";
 
 // ========================================
 // WHATSAPP ORDER SETTINGS
