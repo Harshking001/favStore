@@ -94,7 +94,7 @@ const Footer = () => {
           <div className="follow">
 
             <a
-              href="https://facebook.com/"
+              href="https://www.facebook.com/profile.php?id=61598428228582"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -103,7 +103,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="https://instagram.com/"
+              href="https://instagram.com/favStore_254"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
