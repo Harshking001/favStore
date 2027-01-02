@@ -1,7 +1,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { supabase } from "../../../social/src/lib/supabaseClient";
+import { supabase } from "../lib/supabaseClient";
 import "./ShopPage.css";
 import Footer from "../components/Footer/Footer";
 
